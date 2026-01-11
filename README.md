@@ -2,8 +2,8 @@
 
 Este repositório contém o código-fonte e os experimentos desenvolvidos para o Trabalho de Conclusão de Curso (TCC) do **MBA em Ciência de Dados da USP/São Carlos**.
 
-📄 **Título do Trabalho:** Arquitetura Híbrida de Deep Learning para Classificação de Patentes em Português
-👨‍💻 **Autor:** Humberto Fujita
+📄 **Título do Trabalho:** Arquitetura Híbrida de Deep Learning para Classificação de Patentes em Português<br>
+👨‍💻 **Autor:** Humberto Fujita<br>
 
 ## 🎯 Objetivo do Projeto
 O objetivo deste trabalho foi desenvolver e comparar modelos de Aprendizado de Máquina para realizar a **classificação automática** de pedidos de patente, usando os metadados publicados na Revista da Propriedade Industrial (RPI).
